@@ -1,0 +1,24 @@
+# Environnement virtuel
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Sorties generees : reproductibles en relancant main.py
+results/runs/
+results/*.csv
+results/*.json
+plots/*.png
+
+# Le jeu de donnees reste versionne (il est la source de la calibration)
+!data/dataset.csv
+
+# Editeurs
+.vscode/settings.json
+.idea/
+.DS_Store
+Thumbs.db

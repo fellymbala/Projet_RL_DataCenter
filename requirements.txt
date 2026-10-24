@@ -1,0 +1,15 @@
+# Projet : controle thermique adaptatif d'un centre de donnees
+# par apprentissage par renforcement profond sous contraintes.
+#
+# Python 3.11 ou superieur.
+#   py -3.11 -m venv .venv
+#   .venv\Scripts\activate
+#   pip install -r requirements.txt
+
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+gymnasium>=0.29
+stable-baselines3>=2.3
+torch>=2.2
+tensorboard>=2.16
